@@ -67,6 +67,26 @@
         "billing_unit": "per_second",
         "usd_per_sec": { "veo3.1_from": 0.20, "veo3.1_fast_min": 0.08, "veo3.1_fast_max": 0.10 },
         "source": "https://wavespeed.ai/"
+      },
+      {
+        "provider": "CLōD",
+        "official": false,
+        "variant": "Veo 3.1",
+        "billing_unit": "per_second",
+        "usd_per_sec": { "720p": 0.414, "1080p": 0.414 },
+        "est_5s_usd": { "720p": 2.07, "1080p": 2.07 },
+        "note": "Per second of output; audio optional. Checked 2026-12-20.",
+        "source": "https://clod.io/video-api-pricing"
+      },
+      {
+        "provider": "CLōD",
+        "official": false,
+        "variant": "Veo 3.1 Fast",
+        "billing_unit": "per_second",
+        "usd_per_sec": { "720p": 0.104, "1080p": 0.125 },
+        "est_5s_usd": { "720p": 0.52, "1080p": 0.625 },
+        "note": "Per second of output; audio optional. Veo 3.1 Lite is $0.052/s (720p) / $0.083/s (1080p). Checked 2026-12-20.",
+        "source": "https://clod.io/video-api-pricing"
       }
     ],
     "wan-3.0-standard": [
@@ -135,6 +155,15 @@
         "usd_per_sec": { "480p": 0.05, "720p": 0.10, "1080p": 0.20 },
         "est_5s_usd": { "720p": 0.50, "1080p": 1.00 },
         "source": "https://runware.ai/pricing"
+      },
+      {
+        "provider": "CLōD",
+        "official": false,
+        "billing_unit": "per_second",
+        "usd_per_sec": { "480p": 0.044, "720p": 0.088, "1080p": 0.175 },
+        "est_5s_usd": { "720p": 0.44, "1080p": 0.875 },
+        "note": "Per second of output; audio on by default. Checked 2026-12-20.",
+        "source": "https://clod.io/video-api-pricing"
       }
     ],
     "wan-3.0-prime": [
@@ -235,6 +264,15 @@
         "usd_per_sec": { "480p": 0.2205, "720p": 0.473, "1080p": 1.164 },
         "est_5s_usd": { "720p": 2.365, "1080p": 5.82 },
         "source": "https://fal.ai/models/bytedance/seedance-2.5/text-to-video"
+      },
+      {
+        "provider": "CLōD",
+        "official": false,
+        "billing_unit": "per_second",
+        "usd_per_sec": { "720p": 0.239, "1080p": 0.589, "4k": 0.946 },
+        "est_5s_usd": { "720p": 1.195, "1080p": 2.945 },
+        "note": "Per second of output, no minimum clip length. Launch pricing through 2026-12-31; checked 2026-12-20.",
+        "source": "https://clod.io/video-api-pricing"
       }
     ],
     "seedance-2.0": [
@@ -277,6 +315,15 @@
         "usd_per_sec": { "480p": 0.1442, "720p": 0.3034, "1080p": 0.682 },
         "est_5s_usd": { "720p": 1.517, "1080p": 3.41 },
         "source": "https://fal.ai/models/bytedance/seedance-2.0/text-to-video"
+      },
+      {
+        "provider": "CLōD",
+        "official": false,
+        "billing_unit": "per_second",
+        "usd_per_sec": { "720p": 0.156, "1080p": 0.388, "4k": 0.805 },
+        "est_5s_usd": { "720p": 0.78, "1080p": 1.94 },
+        "note": "Per second of output. Seedance 2.0 Fast: $0.122/s (720p); Seedance 2.0 Mini: $0.078/s (720p). Launch pricing through 2026-12-31; checked 2026-12-20.",
+        "source": "https://clod.io/video-api-pricing"
       }
     ],
     "kling": [
@@ -323,6 +370,16 @@
         "billing_unit": "per_second",
         "usd_per_sec": { "v2.6_no_audio": 0.07, "v2.6_audio": 0.14, "o3_4k": 0.42 },
         "source": "https://fal.ai/models"
+      },
+      {
+        "provider": "CLōD",
+        "official": false,
+        "variant": "Kling 4.0",
+        "billing_unit": "per_second",
+        "usd_per_sec": { "720p": 0.146, "1080p": 0.219, "4k": 0.569 },
+        "est_5s_usd": { "720p": 0.73, "1080p": 1.095 },
+        "note": "Per second of output. Kling 4.0 Flash (720p) is $0.088/s. Launch pricing through 2026-12-31; checked 2026-12-20.",
+        "source": "https://clod.io/video-api-pricing"
       }
     ],
     "hailuo-minimax-h3": [
@@ -369,6 +426,16 @@
         "usd_per_sec": { "480p": 0.0375, "768p": 0.06 },
         "est_5s_usd": { "768p": 0.30 },
         "source": "https://apiko.app/models/minimax-h3-max-turbo"
+      },
+      {
+        "provider": "CLōD",
+        "official": false,
+        "variant": "MiniMax H3",
+        "billing_unit": "per_second",
+        "usd_per_sec": { "768p": 0.058, "2k": 0.094 },
+        "est_5s_usd": { "768p": 0.29 },
+        "note": "Per second of output; synchronized audio. MiniMax H3 Lite is $0.040/s (480p/720p); H3 Highspeed is $0.060/s (480p/720p). Launch pricing through 2026-12-31; checked 2026-12-20.",
+        "source": "https://clod.io/video-api-pricing"
       }
     ]
   }

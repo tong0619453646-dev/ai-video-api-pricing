@@ -52,6 +52,7 @@ Google's official Vertex AI / Gemini API rates include synchronized audio by def
 | Runware | Veo 3.1 / Veo 3.1 Fast | $0.20 / $0.08-$0.10 | $0.20 / $0.08-$0.10 | $1.00 / $0.40-$0.50 | Per second (Standard listed from $0.20/s without audio; Lite from $0.03/s). | [Runware pricing](https://runware.ai/pricing) |
 | WaveSpeedAI | Veo 3.1 / Veo 3.1 Fast | $0.20 / $0.08-$0.10 | $0.20 / $0.08-$0.10 | $1.00 / $0.40-$0.50 | Per second; Bronze tier capped at 2 concurrent tasks, Silver (any top-up) unlocks 300. | [WaveSpeedAI](https://wavespeed.ai/) |
 | Replicate | Veo 3.1 / Veo 3.1 Fast | From $0.10 (Fast, no audio) | Varies by audio/res | From $0.50 | Per output second on official `google/veo-3.1` and `google/veo-3.1-fast` endpoints. | [Replicate Veo 3.1 Fast](https://replicate.com/google/veo-3.1-fast) |
+| CLōD | Veo 3.1 / Veo 3.1 Fast | $0.414 / $0.104 | $0.414 / $0.125 | $2.07 / $0.52 (Veo 3.1 / Fast, 720p) | Per second of output; audio optional. Veo 3.1 Lite is $0.052/s (720p) / $0.083/s (1080p). | [CLōD video pricing](https://clod.io/video-api-pricing) |
 
 ### Wan 3.0 (Standard and Prime)
 
@@ -67,6 +68,7 @@ Alibaba Cloud Model Studio is the official provider (Singapore / International l
 | fal.ai | Wan 3.0 Standard | $0.050 | $0.100 | $0.200 | $0.50 / $1.00 | Per second; matches official International list. | [fal.ai Wan 3.0](https://fal.ai/models/alibaba/wan-3.0/text-to-video) |
 | OpenRouter | Wan 3.0 Standard | $0.050 | $0.100 | $0.200 | $0.50 / $1.00 | Pass-through list price; no reference-video input. | [OpenRouter Wan 3.0](https://openrouter.ai/alibaba/wan-3.0) |
 | Runware | Wan 3.0 Standard | $0.050 | $0.100 | $0.200 | $0.50 / $1.00 | List rate; page banner periodically shows promo discounts. | [Runware pricing](https://runware.ai/pricing) |
+| CLōD | Wan 3.0 Standard | $0.044 | $0.088 | $0.175 | $0.44 / $0.875 | Per second of output; audio on by default. | [CLōD video pricing](https://clod.io/video-api-pricing) |
 | APIKO | Wan 3.0 Prime | $0.0544 | $0.112 | $0.224 | $0.56 / $1.12 | High-speed Prime edition; per second. | [APIKO Wan 3.0 Prime](https://apiko.app/models/wan3.0-prime-text-to-video) |
 | EvoLink | Wan 3.0 Prime | $0.058 | $0.120 | $0.239 | $0.60 / $1.195 | High-speed Prime edition; per second. | [EvoLink Wan 3.0 Prime](https://evolink.ai/wan-3-0-prime) |
 | Kie.ai | Wan 3.0 Prime | $0.0612 | $0.126 | $0.252 | $0.63 / $1.26 | Credits (200 per $1). | [Kie.ai Wan 3.0 Prime](https://kie.ai/wan3.0-video-prime) |
@@ -91,6 +93,8 @@ BytePlus ModelArk is the official international provider and bills by video toke
 | Replicate | Seedance 2.0 | $0.080 | $0.180 | $0.450 | $0.90 / $2.25 | Per second (4K at $1.00/s). | [Replicate Seedance 2.0](https://replicate.com/bytedance/seedance-2.0) |
 | Kie.ai | Seedance 2.0 | $0.095 | $0.205 | $0.510 | $1.025 / $2.55 | Credits (+10% top-up bonus); Mini is $0.041/s at 720p. | [Kie.ai Seedance 2.0](https://kie.ai/seedance-2-0) |
 | fal.ai | Seedance 2.0 | $0.1442 | $0.3034 | $0.682 | $1.517 / $3.41 | Billed at $0.014 per 1k tokens. | [fal.ai Seedance 2.0](https://fal.ai/models/bytedance/seedance-2.0/text-to-video) |
+| CLōD | Seedance 2.5 | N/A | $0.239 | $0.589 | $1.195 / $2.945 | Per second of output, no minimum clip length; 4K is $0.946/s. Launch pricing through Dec 31, 2026. | [CLōD video pricing](https://clod.io/video-api-pricing) |
+| CLōD | Seedance 2.0 | N/A | $0.156 | $0.388 | $0.78 / $1.94 | Per second of output; 4K is $0.805/s. Fast: $0.122/s (720p); Mini: $0.078/s (720p). Launch pricing through Dec 31, 2026. | [CLōD video pricing](https://clod.io/video-api-pricing) |
 
 ### Kling 4.0 and 3.0
 
@@ -104,6 +108,7 @@ Kling's official API bills in prepaid resource units (`units/s`), valued around 
 | Runway Dev API | Kling 3.0 (Standard / Pro) | $0.09 (no audio) | $0.12 (no audio) / $0.17 (audio) | $0.45 / $0.60-$0.85 | Billed in credits ($0.01/credit); 4K is $0.43/s. | [Runway API pricing](https://docs.dev.runwayml.com/guides/pricing/) |
 | Kie.ai | Kling 3.0 / O3 | $0.0755 (no audio) / $0.1135 (audio) | $0.101 (no audio) / $0.126-$0.151 (audio) | $0.378-$0.568 / $0.505-$0.755 | Credits (~10% below official baseline); native 4K is $0.3775/s. | [Kie.ai pricing](https://kie.ai/pricing) |
 | fal.ai | Kling 2.6 / O3 (4K) | $0.07 (v2.6, no audio) | $0.14 (v2.6, audio) | $0.35 / $0.70 (v2.6) | Per output second; Kling O3 native 4K is $0.42/s. | [fal.ai models](https://fal.ai/models) |
+| CLōD | Kling 4.0 | $0.146 | $0.219 | $0.73 / $1.095 | Per second of output; 4K is $0.569/s. Kling 4.0 Flash (720p) is $0.088/s. Launch pricing through Dec 31, 2026. | [CLōD video pricing](https://clod.io/video-api-pricing) |
 
 ### Hailuo / MiniMax H3
 
@@ -116,6 +121,7 @@ MiniMax's current generation video line is branded **MiniMax H3** (successor to 
 | Replicate | MiniMax H3 Lite / Highspeed | $0.0125 (Lite) | $0.020 (Lite) / $0.030 (Highspeed) | N/A | $0.10 / $0.15 | Promotional per-second rates on Replicate's official MiniMax endpoints. | [Replicate H3 Lite](https://replicate.com/minimax/h3-lite) |
 | fal.ai | MiniMax H3 Max Turbo | $0.025 | $0.040 | N/A | $0.20 | Per second; standard H3 Max is $0.08/s (768p) / $0.16/s (1080p). | [fal.ai models](https://fal.ai/models) |
 | APIKO | MiniMax H3 Max Turbo | $0.0375 | $0.060 | N/A | $0.30 | Per output second; 5-15s stereo audio included. | [APIKO MiniMax H3 Max Turbo](https://apiko.app/models/minimax-h3-max-turbo) |
+| CLōD | MiniMax H3 | N/A | $0.058 | $0.094 (2K) | $0.29 | Per second of output; synchronized audio. H3 Lite is $0.040/s and H3 Highspeed $0.060/s (480p/720p). Launch pricing through Dec 31, 2026. | [CLōD video pricing](https://clod.io/video-api-pricing) |
 
 For deeper resolution-by-resolution tables including reference-video billing rules, see the dated provider comparisons on [Wan 3.0 API Pricing](https://apiko.app/compare/wan-api-pricing) and [Seedance API Pricing](https://apiko.app/compare/seedance-api-pricing).
 
@@ -145,6 +151,7 @@ If you want to call Veo, Wan, Seedance, and Kling from one balance and one codeb
 | WaveSpeedAI | Per-model REST API | Prepaid USD credits, per-second / per-task; periodic 10-20% promos | Async prediction ID + polling / webhooks | ~$1 trial credit; Bronze = 2 concurrent tasks, Silver (any top-up) = 300 | [wavespeed.ai](https://wavespeed.ai/) |
 | Runware | Unified JSON task array (WebSocket & REST) | Prepaid USD balance, per-second output or serverless GPU ms | Both sync wait and async delivery / webhooks | ~$2 starter credit on eligible developer accounts; no min spend | [runware.ai/pricing](https://runware.ai/pricing) |
 | APIKO | OpenAI-style REST (`POST /v1/videos`) | Prepaid USD balance, per-second or per-clip; no top-up surcharge | Async (`POST /v1/videos` -> poll `GET /v1/videos/{id}`) | Pay-as-you-go ($5 minimum top-up); no subscription | [apiko.app/pricing](https://apiko.app/pricing) |
+| CLōD | OpenAI-style video API (`POST /v1/videos`) plus a fal-compatible API (`https://api.clod.io/fal`) | Prepaid USD balance, per second of output; same key also covers text, image, speech and embeddings | Async job ID + status polling | Free tier with no card: 3 free videos per day; prepaid top-ups from $5, no subscription | [clod.io/video-api-pricing](https://clod.io/video-api-pricing) |
 
 ## Minimal cURL quickstart
 
