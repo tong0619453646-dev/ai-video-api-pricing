@@ -1,48 +1,68 @@
 {
-  "schema_version": "1.0",
-  "last_verified": "2026-12-14",
+  "schema_version": "1.1",
+  "last_verified": "2026-12-28",
   "currency": "USD",
-  "notes": "Public list prices checked against each provider's pricing page or official model docs. All per-second values assume text-to-video or image-to-video without reference-video input unless noted.",
+  "notes": "Public list prices checked against each provider's pricing page or official model docs (verified through 2026-12-28). All per-second values assume text-to-video or image-to-video without reference-video input unless noted.",
   "models": {
-    "veo-3.1": [
+    "veo-3.1-fast": [
       {
         "provider": "Google Vertex AI",
         "official": true,
-        "variant": "Veo 3.1 (with audio)",
+        "variant": "Veo 3.1 Fast (no audio / with audio)",
         "billing_unit": "per_second",
-        "usd_per_sec": { "720p": 0.40, "1080p": 0.40, "4k": 0.60 },
-        "usd_per_sec_no_audio": { "720p": 0.20, "1080p": 0.20, "4k": 0.40 },
-        "est_5s_usd": { "720p": 2.00, "1080p": 2.00 },
-        "source": "https://cloud.google.com/vertex-ai/generative-ai/pricing"
-      },
-      {
-        "provider": "Google Vertex AI",
-        "official": true,
-        "variant": "Veo 3.1 Fast (with audio)",
-        "billing_unit": "per_second",
+        "usd_per_sec_no_audio": { "720p": 0.08, "1080p": 0.10, "4k": 0.25 },
         "usd_per_sec": { "720p": 0.10, "1080p": 0.12, "4k": 0.30 },
         "est_5s_usd": { "720p": 0.50, "1080p": 0.60 },
-        "source": "https://cloud.google.com/vertex-ai/generative-ai/pricing"
+        "source": "https://ai.google.dev/gemini-api/docs/pricing"
+      },
+      {
+        "provider": "Kie.ai",
+        "official": false,
+        "variant": "Veo 3.1 Fast",
+        "billing_unit": "per_clip_8s",
+        "usd_per_clip": 0.30,
+        "clip_seconds": 8,
+        "usd_per_sec": { "720p": 0.0375, "1080p": 0.0375 },
+        "note": "60 credits ($0.30) per 8s clip (~$0.0375/s effective).",
+        "source": "https://kie.ai/veo-3-1"
       },
       {
         "provider": "APIKO",
         "official": false,
-        "variant": "Veo 3.1 Fast (with audio)",
-        "billing_unit": "per_clip_8s",
-        "usd_per_clip": 0.23,
-        "clip_seconds": 8,
-        "usd_per_sec": { "720p": 0.02875 },
+        "variant": "Veo 3.1 Fast (no audio / with audio)",
+        "billing_unit": "per_second",
+        "usd_per_sec_no_audio": { "720p": 0.096, "1080p": 0.12, "4k": 0.30 },
+        "usd_per_sec": { "720p": 0.12, "1080p": 0.144, "4k": 0.36 },
+        "est_5s_usd": { "720p": 0.60, "1080p": 0.72 },
+        "note": "4/6/8s clips; pay-as-you-go, no GCP setup.",
         "source": "https://apiko.app/models/veo-3.1-fast"
       },
       {
         "provider": "fal.ai",
         "official": false,
-        "variant": "Veo 3.1 Standard",
+        "variant": "Veo 3.1 Fast (no audio / with audio)",
         "billing_unit": "per_second",
-        "usd_per_sec": { "720p": 0.40, "1080p": 0.40, "4k": 0.60 },
-        "usd_per_sec_no_audio": { "720p": 0.20, "1080p": 0.20, "4k": 0.40 },
-        "est_5s_usd": { "720p": 2.00, "1080p": 2.00 },
-        "source": "https://fal.ai/models/fal-ai/veo3.1"
+        "usd_per_sec_no_audio": { "720p": 0.10, "1080p": 0.10, "4k": 0.30 },
+        "usd_per_sec": { "720p": 0.15, "1080p": 0.15, "4k": 0.35 },
+        "source": "https://fal.ai/models/fal-ai/veo3.1/fast"
+      },
+      {
+        "provider": "Replicate",
+        "official": false,
+        "variant": "Veo 3.1 Fast (no audio / with audio)",
+        "billing_unit": "per_second",
+        "usd_per_sec_no_audio": { "720p": 0.10, "1080p": 0.10 },
+        "usd_per_sec": { "720p": 0.15, "1080p": 0.15 },
+        "source": "https://replicate.com/google/veo-3.1-fast"
+      },
+      {
+        "provider": "WaveSpeedAI",
+        "official": false,
+        "variant": "Veo 3.1 Fast",
+        "billing_unit": "per_second",
+        "usd_per_sec_no_audio": { "720p": 0.10 },
+        "usd_per_sec": { "720p": 0.15, "1080p": 0.15 },
+        "source": "https://wavespeed.ai/models/google/veo-3.1-fast"
       },
       {
         "provider": "Runway Dev API",
@@ -51,22 +71,182 @@
         "billing_unit": "credits_per_second",
         "usd_per_sec": { "veo3.1_audio": 0.40, "veo3.1_no_audio": 0.20, "veo3.1_fast_audio": 0.15, "veo3.1_fast_no_audio": 0.10 },
         "source": "https://docs.dev.runwayml.com/guides/pricing/"
+      }
+    ],
+    "veo-3.1-lite": [
+      {
+        "provider": "APIKO",
+        "official": false,
+        "variant": "Veo 3.1 Lite",
+        "billing_unit": "per_clip_flat",
+        "usd_per_clip": 0.12,
+        "usd_per_sec": { "720p_4s": 0.03, "720p_6s": 0.02, "720p_8s": 0.015 },
+        "note": "$0.12 flat per 720p clip (4s / 6s / 8s).",
+        "source": "https://apiko.app/models/veo-3.1-lite"
       },
       {
-        "provider": "Runware",
-        "official": false,
-        "variant": "Veo 3.1 / Veo 3.1 Fast",
+        "provider": "Google Gemini API",
+        "official": true,
+        "variant": "Veo 3.1 Lite (with audio)",
         "billing_unit": "per_second",
-        "usd_per_sec": { "veo3.1_from": 0.20, "veo3.1_fast_min": 0.08, "veo3.1_fast_max": 0.10, "veo3.1_lite_from": 0.03 },
-        "source": "https://runware.ai/pricing"
+        "usd_per_sec": { "720p": 0.05, "1080p": 0.08 },
+        "source": "https://ai.google.dev/gemini-api/docs/pricing"
+      },
+      {
+        "provider": "fal.ai",
+        "official": false,
+        "variant": "Veo 3.1 Lite",
+        "billing_unit": "per_second",
+        "usd_per_sec": { "720p": 0.05, "1080p": 0.08 },
+        "source": "https://fal.ai/models/fal-ai/veo3.1/lite"
+      },
+      {
+        "provider": "Replicate",
+        "official": false,
+        "variant": "Veo 3.1 Lite",
+        "billing_unit": "per_second",
+        "usd_per_sec": { "720p": 0.05, "1080p": 0.08 },
+        "source": "https://replicate.com/google/veo-3.1-lite"
       },
       {
         "provider": "WaveSpeedAI",
         "official": false,
-        "variant": "Veo 3.1 / Veo 3.1 Fast",
+        "variant": "Veo 3.1 Lite",
         "billing_unit": "per_second",
-        "usd_per_sec": { "veo3.1_from": 0.20, "veo3.1_fast_min": 0.08, "veo3.1_fast_max": 0.10 },
-        "source": "https://wavespeed.ai/"
+        "usd_per_sec": { "720p": 0.05, "1080p": 0.08 },
+        "source": "https://wavespeed.ai/models/google/veo-3.1-lite"
+      },
+      {
+        "provider": "Runware",
+        "official": false,
+        "variant": "Veo 3.1 Lite",
+        "billing_unit": "per_second",
+        "usd_per_sec": { "720p": 0.05, "1080p": 0.08 },
+        "source": "https://runware.ai/models/google-veo-3-1-lite"
+      }
+    ],
+    "kling-4.5-preview": [
+      {
+        "provider": "APIKO",
+        "official": false,
+        "variant": "Kling 4.5 Preview (native audio)",
+        "billing_unit": "per_second",
+        "usd_per_sec": { "480p": 0.0529, "1080p": 0.145 },
+        "est_5s_usd": { "480p": 0.2645, "1080p": 0.725 },
+        "note": "Pay-as-you-go, no $500 prepaid pack.",
+        "source": "https://apiko.app/models/kling-4.5-preview"
+      },
+      {
+        "provider": "Kie.ai",
+        "official": false,
+        "variant": "Kling 4.5 Preview",
+        "billing_unit": "credits_per_second",
+        "usd_per_sec": { "480p": 0.044, "1080p": 0.177 },
+        "est_5s_usd": { "480p": 0.22, "1080p": 0.885 },
+        "source": "https://kie.ai/kling-4-5"
+      },
+      {
+        "provider": "Kling AI",
+        "official": true,
+        "variant": "Kling 4.5 Preview",
+        "billing_unit": "units_per_second",
+        "usd_per_sec": { "480p": 0.049, "1080p": 0.197 },
+        "est_5s_usd": { "480p": 0.245, "1080p": 0.985 },
+        "source": "https://kling.ai/dev/pricing"
+      },
+      {
+        "provider": "fal.ai",
+        "official": false,
+        "variant": "Kling 4.5 Preview",
+        "billing_unit": "per_second",
+        "usd_per_sec": { "480p": 0.049, "1080p": 0.197 },
+        "est_5s_usd": { "480p": 0.245, "1080p": 0.985 },
+        "source": "https://fal.ai/models/fal-ai/kling-video/v4.5/text-to-video"
+      },
+      {
+        "provider": "Replicate",
+        "official": false,
+        "variant": "Kling 4.5 Preview",
+        "billing_unit": "per_second",
+        "usd_per_sec": { "480p": 0.049, "1080p": 0.197 },
+        "est_5s_usd": { "480p": 0.245, "1080p": 0.985 },
+        "source": "https://replicate.com/kwaivgi/kling-v4.5-preview"
+      },
+      {
+        "provider": "EvoLink",
+        "official": false,
+        "variant": "Kling 4.5 Preview",
+        "billing_unit": "per_second",
+        "usd_per_sec": { "480p": 0.06, "1080p": 0.222 },
+        "est_5s_usd": { "480p": 0.30, "1080p": 1.11 },
+        "source": "https://evolink.ai/kling-4-5-preview"
+      },
+      {
+        "provider": "WaveSpeedAI",
+        "official": false,
+        "variant": "Kling 4.5 Preview",
+        "billing_unit": "per_second",
+        "usd_per_sec": { "480p": 0.066, "1080p": 0.246 },
+        "est_5s_usd": { "480p": 0.33, "1080p": 1.23 },
+        "source": "https://wavespeed.ai/models/kwaivgi/kling-v4.5-preview/text-to-video"
+      },
+      {
+        "provider": "Higgsfield",
+        "official": false,
+        "variant": "Kling 4.5 Preview",
+        "billing_unit": "subscription_credits",
+        "usd_per_sec": { "480p": 0.098, "1080p": 0.381 },
+        "est_5s_usd": { "480p": 0.49, "1080p": 1.905 },
+        "note": "Effective rate on Plus ($59/mo, 1,200 credits fully utilized).",
+        "source": "https://higgsfield.ai/kling-4.5"
+      }
+    ],
+    "grok-imagine-video-1.5": [
+      {
+        "provider": "APIKO",
+        "official": false,
+        "variant": "Grok Imagine Video 1.5",
+        "billing_unit": "per_second",
+        "usd_per_sec": { "480p": 0.0156, "720p": 0.02925, "1080p": 0.052 },
+        "est_5s_usd": { "480p": 0.078, "720p": 0.14625, "1080p": 0.26 },
+        "source": "https://apiko.app/models/grok-imagine-video-1.5"
+      },
+      {
+        "provider": "Kie.ai",
+        "official": false,
+        "variant": "Grok Imagine Video 1.5",
+        "billing_unit": "credits_per_second",
+        "usd_per_sec": { "480p": 0.024, "720p": 0.045, "1080p": 0.08 },
+        "est_5s_usd": { "480p": 0.12, "720p": 0.225, "1080p": 0.40 },
+        "source": "https://kie.ai/grok-imagine-video"
+      },
+      {
+        "provider": "fal.ai",
+        "official": false,
+        "variant": "Grok Imagine Video 1.5",
+        "billing_unit": "per_second",
+        "usd_per_sec": { "480p": 0.05, "720p": 0.07 },
+        "est_5s_usd": { "480p": 0.25, "720p": 0.35 },
+        "source": "https://fal.ai/models/xai/grok-imagine-video/text-to-video"
+      },
+      {
+        "provider": "WaveSpeedAI",
+        "official": false,
+        "variant": "Grok Imagine Video 1.5",
+        "billing_unit": "per_second",
+        "usd_per_sec": { "480p": 0.05, "720p": 0.07 },
+        "est_5s_usd": { "480p": 0.25, "720p": 0.35 },
+        "source": "https://wavespeed.ai/models/xai/grok-imagine-video"
+      },
+      {
+        "provider": "xAI",
+        "official": true,
+        "variant": "Grok Imagine Video 1.5",
+        "billing_unit": "per_second",
+        "usd_per_sec": { "480p": 0.08, "720p": 0.14, "1080p": 0.25 },
+        "est_5s_usd": { "480p": 0.40, "720p": 0.70, "1080p": 1.25 },
+        "note": "+$0.01 per input image.",
+        "source": "https://docs.x.ai/docs/models"
       }
     ],
     "wan-3.0-standard": [
@@ -269,6 +449,16 @@
         "usd_per_sec": { "480p": 0.095, "720p": 0.205, "1080p": 0.51 },
         "est_5s_usd": { "720p": 1.025, "1080p": 2.55 },
         "source": "https://kie.ai/seedance-2-0"
+      },
+      {
+        "provider": "EvoLink",
+        "official": false,
+        "variant": "Seedance 2.0 Mini",
+        "billing_unit": "per_second",
+        "usd_per_sec": { "480p": 0.019, "720p": 0.04 },
+        "est_5s_usd": { "720p": 0.20 },
+        "note": "Includes 60% Mini promotion.",
+        "source": "https://evolink.ai/seedance-2-0-mini"
       },
       {
         "provider": "fal.ai",
